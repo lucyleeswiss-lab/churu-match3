@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6EBD7">
-<title>마늘이 츄르 매치3 🐾 얼룩이 간식 보태기</title>
-<meta name="description" content="턱시도 마늘이와 츄르 상자에서 3개씩 맞추는 무료 퍼즐 게임. 우리 동네 얼룩이의 TNR 중성화 응원 게이지도 함께 채워 보세요!">
+<title>츄르 매치3 · 길냥이 중성화 기금 🐾</title>
+<meta name="description" content="츄르 상자에서 3개씩 맞추는 무료 퍼즐 게임. 길냥이 중성화 기금 게이지도 함께 채워 보세요!">
 <link rel="canonical" href="https://lucyleeswiss-lab.github.io/churu-match3/">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="마늘이 츄르 매치3">
-<meta property="og:title" content="마늘이 츄르 매치3 🐾">
-<meta property="og:description" content="츄르 3개를 맞추고 얼룩이의 응원 게이지를 채워요. 턱시도 마늘이와 함께하는 무료 매치3 퍼즐!">
+<meta property="og:site_name" content="츄르 매치3 · 길냥이 중성화 기금">
+<meta property="og:title" content="츄르 매치3 · 길냥이 중성화 기금 🐾">
+<meta property="og:description" content="츄르 3개를 맞추고 길냥이 중성화 기금을 채워요. 무료 매치3 퍼즐!">
 <meta property="og:url" content="https://lucyleeswiss-lab.github.io/churu-match3/">
 <meta property="og:image" content="https://lucyleeswiss-lab.github.io/churu-match3/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="마늘이 츄르 매치3 — 츄르를 3개씩 맞추는 고양이 퍼즐 게임">
+<meta property="og:image:alt" content="츄르 매치3 · 길냥이 중성화 기금 — 츄르를 3개씩 맞추는 고양이 퍼즐 게임">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="마늘이 츄르 매치3 🐾">
-<meta name="twitter:description" content="츄르 3개를 맞추고 얼룩이의 응원 게이지를 채워요. 턱시도 마늘이와 함께하는 무료 매치3 퍼즐!">
+<meta name="twitter:title" content="츄르 매치3 · 길냥이 중성화 기금 🐾">
+<meta name="twitter:description" content="츄르 3개를 맞추고 길냥이 중성화 기금을 채워요. 무료 매치3 퍼즐!">
 <meta name="twitter:image" content="https://lucyleeswiss-lab.github.io/churu-match3/og-image.png">
 <link rel="preload" href="./fonts/Jua-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -125,6 +125,11 @@
     font-family:"Jua", "Pretendard", sans-serif;
     font-size:22px; line-height:1.15; margin:0;
     letter-spacing:-.01em;
+  }
+  h1 .h1-sub{
+    display:block; margin-top:1px;
+    font-size:15px; line-height:1.2; letter-spacing:0;
+    color:var(--coral-d);
   }
   .titles p{
     margin:3px 0 0; font-size:11.5px; color:var(--muted); line-height:1.3;
@@ -640,8 +645,8 @@
   <header class="top">
     <div class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#g-cat"/></svg></div>
     <div class="titles">
-      <h1>마늘이 츄르 매치3</h1>
-      <p>턱시도 마늘이와 츄르 상자에서 3개씩 맞추기</p>
+      <h1>츄르 매치3 <span class="h1-sub">길냥이 중성화 기금</span></h1>
+      <p>츄르를 맞추면 중성화 기금이 쌓여요</p>
     </div>
     <button class="icon-btn" id="soundBtn" aria-label="효과음 켜기 또는 끄기">
       <svg class="on-mark" viewBox="0 0 24 24"><use href="#ic-sound"/></svg>
@@ -658,7 +663,7 @@
     </div>
     <div class="goal-body">
       <div class="goal-top">
-        <span class="goal-sub">이번 목표 고양이</span>
+        <span class="goal-sub">이번 중성화 모금 목표</span>
         <span class="relay" id="relayChain">
           <b class="on">1</b><i></i><b>2</b><i></i><b>3</b>
         </span>
@@ -673,7 +678,7 @@
         <span class="of">/ 150,000원</span>
         <span class="rate">1,000점 = 100원</span>
       </div>
-      <div class="goal-note" id="goalNote">TNR 중성화 프로젝트 #1 · 달성 시 다음 고양이 #2로 릴레이</div>
+      <div class="goal-note" id="goalNote">중성화 기금 #1 · 달성 시 다음 고양이 #2로 릴레이</div>
     </div>
   </section>
 
@@ -689,7 +694,7 @@
         <b class="num" id="churuEl">0</b>
       </div>
       <div class="gauge"><i id="gaugeEl"></i></div>
-      <span class="sub">길고양이 간식 응원 게이지</span>
+      <span class="sub">길고양이 중성화 기금 게이지</span>
     </div>
   </section>
 
@@ -702,7 +707,7 @@
   </section>
 
   <section class="next">
-    <span class="lab2">다음 응원 100원까지</span>
+    <span class="lab2">다음 모금 100원까지</span>
     <div class="next-track"><i id="nextFill"></i></div>
     <span class="left num" id="nextLeft">1,000점</span>
   </section>
@@ -715,7 +720,7 @@
   <section class="promo" id="promo" aria-labelledby="promoTitle">
     <div class="promo-head">
       <h2 id="promoTitle">🐾 얼룩이 간식 보태기 <span class="pill">쿠팡 추천</span></h2>
-      <p class="promo-sub">마늘이가 좋아하는 츄르와 인기 간식을 모았어요.</p>
+      <p class="promo-sub">고양이가 좋아하는 츄르와 인기 간식을 모았어요.</p>
     </div>
     <p class="promo-disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <div class="promo-list">
@@ -738,7 +743,7 @@
         </span>
       </a>
     </div>
-    <p class="promo-note">게임 속 응원 게이지는 응원의 마음을 담은 수치이며 실제 후원금과는 무관합니다.</p>
+    <p class="promo-note">게임 속 중성화 기금 게이지는 게임 안의 수치이며 실제 후원금 모금과는 무관합니다.</p>
   </section>
 </div>
 
@@ -1113,7 +1118,7 @@
 
     if (won >= GOAL_WON){
       goalChip.textContent = "달성";
-      goalNote.textContent = "얼룩이 목표 완료! 다음 목표 길고양이 #2를 기다리는 중";
+      goalNote.textContent = "얼룩이 중성화 기금 완료! 다음 목표 길고양이 #2를 기다리는 중";
       if (relayChain.children[0]) relayChain.children[0].className = "done";
     }
 
